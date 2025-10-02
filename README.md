@@ -1,74 +1,73 @@
-# React Todo App with Tailwind CSS
+# XFactor Todo App
 
-A beautiful, modern todo application built with React and Tailwind CSS featuring a dark theme with vibrant accents.
+A beautiful, modern todo application built with React and Tailwind CSS. Features a sleek dark theme with gradient accents, smooth animations, and full CRUD functionality.
 
-## Features
+## ✨ Features
 
-- ✨ **Beautiful Design**: Modern dark theme with gradient accents
-- 📱 **Responsive**: Works perfectly on all devices
-- 💾 **Persistent Storage**: Todos saved in localStorage
-- 🎯 **Filtering**: View All, Active, or Completed todos
-- ✏️ **Inline Editing**: Double-click to edit todos
-- 📊 **Statistics**: Track total, active, and completed todos
-- 🎨 **Smooth Animations**: Fade-in and slide-up effects
-- ♿ **Accessible**: Proper ARIA labels and keyboard navigation
+- ✅ **Add, edit, and delete todos**
+- 🎯 **Filter by All, Active, or Completed**
+- 💾 **Persistent storage** with localStorage
+- 🎨 **Beautiful UI** with gradient accents and glass-morphism
+- 📱 **Fully responsive** design
+- ⚡ **Fast and lightweight** with Vite
+- ♿ **Accessible** with proper ARIA labels
 
-## Tech Stack
+## 🚀 Getting Started
 
-- **React 18** - Modern React with hooks
+### Prerequisites
+- Node.js (version 14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/vibecoding1/xion-project-todo-app.git
+cd xion-project-todo-app
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to `http://localhost:5173`
+
+## 🛠️ Built With
+
+- **React** - Frontend framework
 - **Tailwind CSS** - Utility-first CSS framework
 - **Vite** - Fast build tool and dev server
-- **Local Storage** - Persistent data storage
+- **LocalStorage** - Client-side data persistence
 
-## Getting Started
+## 📦 Available Scripts
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
 
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
+## 🎨 Design System
 
-3. Open your browser and navigate to the local development URL.
+The app features a custom design system with:
+- Dark theme with gradient accents
+- Glass-morphism effects
+- Smooth animations and transitions
+- Responsive grid layouts
+- Accessible color contrast
 
-## Usage
+## 🤝 Contributing
 
-- **Add Todo**: Type in the input field and press Enter or click Add
-- **Complete Todo**: Click the circle checkbox
-- **Edit Todo**: Double-click on the todo text
-- **Delete Todo**: Click the trash icon
-- **Filter**: Use the filter buttons to view All, Active, or Completed todos
-- **Clear Completed**: Remove all completed todos with one click
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-## Project Structure
+## 📄 License
 
-```
-src/
-├── components/
-│   ├── Header.jsx          # App header with title
-│   ├── TodoForm.jsx        # Input form for adding todos
-│   ├── TodoList.jsx        # Container for todo items
-│   ├── TodoItem.jsx        # Individual todo component
-│   ├── FilterButtons.jsx   # Filter controls
-│   └── Stats.jsx           # Statistics display
-├── App.jsx                 # Main app component
-├── main.jsx               # React entry point
-└── index.css              # Tailwind imports and custom styles
-```
+This project is open source and available under the [MIT License](LICENSE).
 
-## Customization
+---
 
-The app uses a custom color palette defined in `tailwind.config.js`:
-- Primary: Purple (#9E7FFF)
-- Secondary: Blue (#38bdf8)
-- Accent: Pink (#f472b6)
-- Background: Dark gray (#171717)
-
-You can easily customize these colors to match your brand or preferences.
-
-## License
-
-MIT License - feel free to use this project for personal or commercial purposes.
+Built with ❤️ using React and Tailwind CSS
